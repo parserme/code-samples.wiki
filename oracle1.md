@@ -42,7 +42,7 @@ alter table some_goods add check (param_material in ('modern', 'classic')) enabl
 Источником данных для генерации будут две системные таблицы Oracle:
 
 ```
-select  from user_tab_columns where table_name='SOME_GOODS';</code></pre>
+select  from user_tab_columns where table_name='SOME_GOODS';
 ```
 
 &mdash; хранит данные о колонках таблиц
