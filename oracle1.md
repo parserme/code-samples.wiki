@@ -26,11 +26,11 @@ create table
 		stock_date date not null,
 		param_size varchar(6),
 		param_color varchar(5),
-		param_material varchar(6),
+		param_material varchar(7),
 		quantity int);
 alter table some_goods add check (param_size in ('small','medium','large')) enable;
 alter table some_goods add check (param_color in ('white', 'red', 'black')) enable;
-alter table some_goods add check (param_material in ('wooden', 'metal')) enable;
+alter table some_goods add check (param_material in ('modern', 'classic')) enable;
 ```
 
 &mdash; создаётся таблица для ежедневного учёта движения товаров на складе.
